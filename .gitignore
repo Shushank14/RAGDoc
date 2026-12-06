@@ -1,0 +1,16 @@
+# Environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded documents
+documents/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
