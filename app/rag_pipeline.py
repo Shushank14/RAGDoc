@@ -1,11 +1,11 @@
 import hashlib
 import streamlit as st
 
-from app.pdf_loader import load_pdf
-from app.text_splitter import split_text
-from app.embeddings import create_embeddings
-from app.vector_store import create_vector_store
-from app.llm import generate_answer
+from pdf_loader import load_pdf
+from text_splitter import split_text
+from embeddings import create_embeddings
+from vector_store import create_vector_store
+from llm import generate_answer
 
 
 @st.cache_resource
