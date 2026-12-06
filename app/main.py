@@ -1,7 +1,7 @@
 import os
 import streamlit as st
 
-from app.rag_pipeline import ask_question
+from rag_pipeline import ask_question
 
 
 st.set_page_config(
